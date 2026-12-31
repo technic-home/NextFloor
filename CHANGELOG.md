@@ -4,6 +4,10 @@ All notable changes to NextFloor, newest first. Every release lists what is **Ad
 
 ## [Unreleased]
 
+### Added
+
+- **Single room** in the panel shows just the selected room while keeping room navigation available. Close the room to see the full plan again (#474).
+
 ## [0.39.13] - 2026-12-31
 
 ### Fixed
